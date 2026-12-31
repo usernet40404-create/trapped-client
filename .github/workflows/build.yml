@@ -1,0 +1,7 @@
+      - run: unzip trapped.zip
+      - run: gradle build
+        working-directory: trapped
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trapped-jar
+          path: trapped/build/libs/*.jar
